@@ -1,6 +1,6 @@
 # Verdict | AI safety and model evaluation framework
 
-[Private deployment](https://verdict-ai-review-lab.remoonaron.chatgpt.site)
+The source is public. To try the demo, download the ZIP from GitHub, extract it and open `dist/index.html`. The hosted version is private.
 
 Open dist/index.html locally or use the private site. Choose v1 and High risk, inspect case 32, then compare all versions. Switch to v3 and Issues. Increase relevance from 95 to 96 to see the decision change. Export the review before leaving. Imported data stays in memory and downloaded reports contain raw text. Use synthetic or redacted content only.
 

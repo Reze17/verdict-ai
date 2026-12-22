@@ -37,4 +37,4 @@ Résumé draft — Developed a 60-case evaluation harness and interactive releas
 
 LinkedIn draft — How many ordinary customers would a stricter assistant turn away? In a simulated evaluation of 60 support prompts, the newest candidate passed every sensitive case but refused three harmless questions. I used those examples to define a regression test before a pilot. My next step is to compare real model snapshots with the same rubric. @Chicago Education Advocacy Cooperative (ChiEAC)
 
-Select the organization tag when posting. Attach a screenshot only after deciding what to make public. Use ChiEAC.html to record actual work, contacts and weekly progress. The project remains private pending permission to share.
+Select the organization tag when posting. Attach a screenshot only after deciding what to make public. Use ChiEAC.html to record actual work, contacts and weekly progress. The source is public on GitHub. The hosted demo requires owner access.
